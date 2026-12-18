@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       marked:
-        specifier: 18.1.2
-        version: 18.1.2
+        specifier: 18.4.2
+        version: 18.4.2
       sanitize-html:
         specifier: 2.18.1
         version: 2.18.1
@@ -3078,8 +3078,8 @@ packages:
     engines: {node: '>= 18'}
     hasBin: true
 
-  marked@18.1.2:
-    resolution: {integrity: sha512-DfOnvLAQ6WYeWxWO1u4RyFOeqyHup6dks5PPqnoFiooU7ipRvidO/2j8plhAHIiZg574E9ZlzSjUiPMLAzFkgg==}
+  marked@18.4.2:
+    resolution: {integrity: sha512-EHujIgGWudiac7qfNcbxZNaxyQej0dGsZhcxGzbnO4HeqaAntrvOnVE5RGrDRMMLjnmooblSINei/xD05Ma0wQ==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -7813,7 +7813,7 @@ snapshots:
 
   marked@15.0.12: {}
 
-  marked@18.1.2: {}
+  marked@18.4.2: {}
 
   math-intrinsics@1.1.0: {}
 
